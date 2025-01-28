@@ -1,0 +1,14 @@
+{
+    "tasks": [
+        {
+            "label": "build aes-app",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "build",
+                "${workspaceFolder}/aes-app/aes-app.csproj"
+            ],
+            "problemMatcher": "$msCompile"
+        }
+    ]
+}

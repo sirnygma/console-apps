@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aes-app", "aes-app\aes-app.csproj", "{AF0CD987-B0A7-93CD-059E-68CF457BA0BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF0CD987-B0A7-93CD-059E-68CF457BA0BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF0CD987-B0A7-93CD-059E-68CF457BA0BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF0CD987-B0A7-93CD-059E-68CF457BA0BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF0CD987-B0A7-93CD-059E-68CF457BA0BA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F25308A3-2516-4023-B5C3-D3BFF6C42DD9}
+	EndGlobalSection
+EndGlobal
