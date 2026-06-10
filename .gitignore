@@ -1,2 +1,3 @@
 /aes-app/bin
 /aes-app/obj
+aes-app/encrypted_data.txt
