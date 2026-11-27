@@ -1,3 +1,9 @@
 /aes-app/bin
 /aes-app/obj
 aes-app/encrypted_data.txt
+
+nupkg/
+/yaml-converter-app.tests/bin
+/yaml-converter-app.tests/obj
+/yaml-converter-app/bin
+/yaml-converter-app/obj
